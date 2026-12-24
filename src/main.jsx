@@ -95,8 +95,8 @@ function App() {
       <div className="timeline-item"><div className="timeline-date">JAN 2022 — MAY 2022</div><div><h3>Cambridge Mobile Telematics</h3><p className="role">Software Developer Intern</p><p>Worked on Python-based testing for a scoring framework, improving testing efficiency by 30%. Created 20+ PostgreSQL reporting scripts and contributed to automated QA workflows.</p></div></div>
     </div><div className="recognition"><div className="recognition-title"><Award size={20}/> RECOGNITION</div><div className="recognition-list">
       <div className="recognition-entry"><h3>Fosfor GenAI Hackathon Winner — 2024</h3><p>Led a team to develop a GenAI-powered Data Science Assistant, competing against 50+ participants.</p></div>
-      <div className="recognition-entry"><h3>Pioneer Squad Innovation Award — LTIMindtree, Q2 FY25</h3><p>Recognised for contributions to innovation as part of the Pioneer Squad.</p></div>
-      <div className="recognition-entry"><h3>AI Inquisitor Badge — Capgemini, Q3 FY26</h3><p>Recognition of curiosity, continuous learning and engagement with emerging AI technologies.</p></div>
+      <div className="recognition-entry"><h3>Pioneer Squad Innovation Award — LTIMindtree, Q2 FY25</h3><p>Recognized for valuable contributions to the INS TAO project, demonstrating innovation, exemplary ownership, dedication, and a strong commitment to team success.</p></div>
+      <div className="recognition-entry"><h3>AI Inquisitor Award — Capgemini, Q3 FY26</h3><p>Recognized for demonstrating exceptional curiosity, a strong commitment to continuous AI learning, and proactive efforts towards upskilling and building capabilities in emerging AI technologies.</p></div>
       <div className="recognition-entry"><h3>Activate Learn-a-thon 2026 — Capgemini</h3><p>Completed a structured learning initiative featuring learning courses, knowledge challenges and quiz-based assessments.</p></div>
     </div></div></section>
 
