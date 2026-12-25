@@ -1,18 +1,8 @@
 # Niraimadi S. — AI Engineer Portfolio
 
-A responsive React + Vite portfolio presenting professional experience across Generative AI, Agentic AI, software engineering and data engineering.
+A React + Vite portfolio configured for GitHub Pages at:
 
-## Sections
-
-- Hero and professional introduction
-- About and engineering experience highlights
-- Core areas of hands-on work
-- Selected enterprise AI projects with industry context
-- Technical expertise and technology stack
-- Professional experience and recognition
-- Education
-- Certifications with a link to the Credly profile
-- Contact links for email, LinkedIn and GitHub
+`https://niraimadi.github.io/ai-engineer-portfolio/`
 
 ## Run locally
 
@@ -21,20 +11,34 @@ npm install
 npm run dev
 ```
 
-## Production build
+## Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Profile links
+## Before publishing
 
-- LinkedIn: https://www.linkedin.com/in/niraimadi-s
-- GitHub: https://github.com/Niraimadi
-- Credly: https://www.credly.com/users/niraimadi-s.649d6d66/badges/credly
-- Email: niraimadikpm@gmail.com
+1. Add the approved resume PDF as `public/Niraimadi_S_AI_Engineer_Resume.pdf`. The header download button points to this path; the resume is not included in this source archive.
+2. When ready, add your actual profile photo at `public/images/profile.jpg` and replace the profile-photo placeholder in `src/main.jsx` with an image element.
+3. The hero artwork is included locally at `public/images/hero-ai-illustration.png` and is cropped from the approved portfolio hero reference.
+4. Company wordmarks use the current Wikimedia Commons image redirects in `src/main.jsx`. The circular SVCE emblem in Education is loaded from the college's official website.
+
+## Portfolio sections
+
+1. About
+2. Core Areas
+3. Selected Work
+4. Technical Skills
+5. Experience and Rewards & Recognition
+6. Education
+7. Certifications
+8. Contact
 
 ## Notes
 
-Project descriptions are written at a public-safe level and avoid disclosing client-identifying information or proprietary implementation details.
+- No client names are exposed in project descriptions.
+- The project-site base path is set in `vite.config.js` for GitHub Pages.
+- The resume URL uses Vite's `BASE_URL` so it resolves correctly on the project site.
+- Section spacing, typography, card contrast, mobile navigation and experience/education layouts have been refined for a more readable, professional presentation.
